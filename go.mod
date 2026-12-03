@@ -3,9 +3,9 @@ module github.com/DharitriCore/drt-go-chain-storage
 go 1.26
 
 require (
+	github.com/DharitriCore/concurrent-map v0.0.0-20261203105026-4f197bcfb184
 	github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4
 	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b
-	github.com/Diveshypatil/concurrent-map v0.0.0-20261201132847-2312cfedcc12
 	github.com/hashicorp/golang-lru v1.0.2
 	github.com/stretchr/testify v1.11.1
 	github.com/syndtr/goleveldb v1.0.1-0.20220721030215-126854af5e6d

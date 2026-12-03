@@ -3,7 +3,7 @@ package fifocache
 import (
 	"sync"
 
-	cmap "github.com/Diveshypatil/concurrent-map"
+	cmap "github.com/DharitriCore/concurrent-map"
 	logger "github.com/DharitriCore/drt-go-chain-logger"
 	"github.com/DharitriCore/drt-go-chain-storage/types"
 )
